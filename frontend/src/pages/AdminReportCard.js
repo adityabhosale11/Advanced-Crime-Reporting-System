@@ -20,9 +20,7 @@ const AdminReportCard = ({ reportId, onUpdate }) => {
     { value: 'Rejected', icon: '❌', color: '#ef4444' }
   ];
 
-  useEffect(() => {
-    fetchReportDetails();
-  }, [reportId]);
+
 
   const fetchReportDetails = async () => {
     try {
@@ -37,6 +35,9 @@ const AdminReportCard = ({ reportId, onUpdate }) => {
     }
   };
 
+    useEffect(() => {
+    fetchReportDetails();
+  }, [fetchReportDetails]);
   const handleStatusUpdate = async (newStatus) => {
     setUpdating(true);
     try {

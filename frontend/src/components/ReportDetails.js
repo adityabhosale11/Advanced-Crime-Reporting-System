@@ -11,9 +11,7 @@ const ReportDetails = () => {
   const [report, setReport] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    fetchReport();
-  }, [fetchReport]);
+  
 
   const fetchReport = async () => {
     try {
@@ -26,6 +24,9 @@ const ReportDetails = () => {
       setLoading(false);
     }
   };
+  useEffect(() => {
+    fetchReport();
+  }, [fetchReport]);
 
   if (loading) {
     return (
