@@ -13,7 +13,7 @@ const ReportDetails = () => {
 
   useEffect(() => {
     fetchReport();
-  }, [id]);
+  }, [fetchReport]);
 
   const fetchReport = async () => {
     try {
