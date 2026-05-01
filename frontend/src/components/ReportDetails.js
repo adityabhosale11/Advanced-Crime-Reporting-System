@@ -26,7 +26,7 @@ const ReportDetails = () => {
   };
   useEffect(() => {
     fetchReport();
-  }, [fetchReport]);
+  }, []);
 
   if (loading) {
     return (

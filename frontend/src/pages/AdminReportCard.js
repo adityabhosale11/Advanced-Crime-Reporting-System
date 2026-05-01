@@ -37,7 +37,7 @@ const AdminReportCard = ({ reportId, onUpdate }) => {
 
     useEffect(() => {
     fetchReportDetails();
-  }, [fetchReportDetails]);
+  }, []);
   const handleStatusUpdate = async (newStatus) => {
     setUpdating(true);
     try {
