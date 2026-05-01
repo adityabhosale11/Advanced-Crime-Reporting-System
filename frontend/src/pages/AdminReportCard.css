@@ -1,0 +1,39 @@
+/* Add to the end of AdminReportCard.css */
+
+.loading-card {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-shimmer {
+  width: 100%;
+}
+
+.shimmer-line {
+  height: 20px;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.shimmer-line:nth-child(1) { width: 60%; }
+.shimmer-line:nth-child(2) { width: 80%; }
+.shimmer-line:nth-child(3) { width: 40%; }
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
