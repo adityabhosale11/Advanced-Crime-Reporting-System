@@ -4,8 +4,8 @@
   "description": "Backend for Advanced Citizen Crime Reporting Module",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "seed": "node seedData.js"
   },
   "keywords": [
